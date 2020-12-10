@@ -25,6 +25,6 @@ Welcome to the linux_tip wiki!
 
 ## java관련 환경변수 설정
 
- JAVA_HOME
- PATH=%JAVA_HOME%\bin
- classpath=%classpath%;.
+   JAVA_HOME<br>
+   PATH=%JAVA_HOME%\bin<br>
+   classpath=%classpath%;.<br>
